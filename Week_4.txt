@@ -1,0 +1,15 @@
+**Target Variable Analysis**
+
+The target variable `paid_late` contains 960,928 records labelled 0 and 453,350 missing values in the training dataset. There are no records labelled 1.
+
+This means the dataset contains no examples of actual late payments. Therefore, it is not suitable for training a reliable binary classification model to predict late payments.
+
+Missing target values will not be treated as negative examples because their actual payment outcome is unknown.
+
+
+- Valid training labels: 960,928
+- Unique target classes: 1
+- Class 0: 100%
+- Class 1: 0%
+- Missing labels: 453,350
+Technical conclusion: Binary classification is not feasible with the current paid_late target.
